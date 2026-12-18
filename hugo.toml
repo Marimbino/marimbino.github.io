@@ -1,0 +1,16 @@
+baseURL = "https://marimbino.github.io/"
+languageCode = "it"
+title = "posts"
+theme = "PaperMod"
+
+[params]
+  ShowReadingTime = true
+  ShowToc = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [['$$', '$$']]
+    inline = [['$', '$']]
